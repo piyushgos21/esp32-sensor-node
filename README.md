@@ -31,11 +31,11 @@ USB-C is for **power and charging only**. The onboard USB-to-UART bridge was rem
 
 [![Environmental and Motion Sensor Node schematic, revision 0.1](./schematic-rev0.1.png)](./schematic-rev0.1.png)
 
-*Current schematic draft — click to enlarge. Battery connector wiring, final footprint checks, and power-budget review remain before fabrication.*
+*Current schematic draft. Battery connector wiring, final footprint checks, and power-budget review remain before fabrication.*
 
 ## Parts List
 
-Current selections as of **November 27, 2026**. Quantities are per board, excluding spares. This is a working BOM, not a final manufacturing release.
+Current selections as of **November 27, 2026**. Quantities are per board, excluding spares. 
 
 ### Main Components and Connectors
 
